@@ -82,7 +82,7 @@ The project was completed as part of the *Predictive Analytics* module and focus
 
 ## Limitations
 - Job sector information is incomplete
-- Results are predictive, not causal
+- Results are predictive.
 - Model performance may vary across regions or industries not fully represented in the data
 
 ---
