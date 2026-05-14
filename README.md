@@ -23,7 +23,7 @@ The project was completed as part of the *Predictive Analytics* module and focus
 
 ### Key Features
 - Language proficiency  
-- Education level  
+- Education levels 
 - Internship experience  
 - University ranking  
 - Demographic attributes  
